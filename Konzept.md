@@ -1,0 +1,22 @@
+##Story
+Spieler kann in (der vierten & fünften) Dimensionen reisen, besucht sowohl "normale" als auch "Fantasy-" Welten, jede mit eigenen "Boss-Gegnern".
+
+##Thema
+Endboss kann direkt bekämpft werden, allerdings ist dies anfangs zu schwierig, Hilfen können in den Levels sowie im Endlosmodus gefunden werden.
+
+##Genre
+Fantasy (mit Magie u.Ä.)
+
+##Funktionen
+- Kampagnenmodus
+- Endlosmodus (zufällige Level)
+- Einstellbare Steuerung
+- Looten & Leveln
+- Itemkäufe
+- Ein "Leben" pro Level
+
+##Darüber hinaus...
+... werden im weiteren Verlauf ggf. noch neue Ideen dazukommen.
+
+##Elementare Ziele.
+(folgt)

@@ -1,4 +1,5 @@
-*Designer + Story:*
+
+Designer + Story:
 Jonas
 Daniel
 

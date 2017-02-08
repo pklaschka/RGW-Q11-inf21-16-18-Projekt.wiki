@@ -1,27 +1,27 @@
 
 Designer + Story:
-Jonas
+Jonas,
 Daniel
 
 Animator:
-Tim
+Tim,
 Daniel
 
 Leveldeveloper:
 Leonhard
 
 Scripter + KI:
-Joshua
+Joshua,
 Florian
 
 Optionen:
-Philipp
+Philipp,
 Carlo
 
 Items + Upgrades:
-Moritz
+Moritz,
 Leonhard
 
 Helfer:
-Pablo
+Pablo,
 Daniel

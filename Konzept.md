@@ -1,5 +1,5 @@
 ##Story
-Spieler kann in (der vierten & fünften) Dimensionen reisen, besucht sowohl "normale" als auch "Fantasy-" Welten, jede mit eigenen "Boss-Gegnern".
+Spieler kann in (der vierten & fünften) Dimensionen reisen, besucht sowohl "normale" als auch "Fantasy-" Welten.
 Durch magische Steine, die er am Anfang ohne es zu wissen berührt hat, wird er in die nächste Dimension teleportiert.
 Hat man alle Steine gesammelt, kommt man nach Hause.
 

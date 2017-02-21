@@ -1,1 +1,0 @@
-Nur Component auf Objekt legen, dann sollte alles funktionieren

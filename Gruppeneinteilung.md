@@ -14,7 +14,7 @@
 - Joshua
 - Florian
 
-###Optionen:
+###Haup-, Levelauswahl- & Optionsmenü:
 - Philipp
 - Carlo
 

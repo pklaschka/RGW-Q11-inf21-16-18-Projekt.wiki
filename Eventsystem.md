@@ -1,3 +1,5 @@
+**Ansprechpartner: S-Florian**
+
 Unity hat ein sehr mächtiges Event (Ereignis) System mit dem man ohne scripten sehr gut Levellogik gestalten kann (d.h. Puzzles, Schalter, etc.). Dieses verwenden wir auch in unserem Projekt.
 
 In Unity sieht ein Event so aus:  

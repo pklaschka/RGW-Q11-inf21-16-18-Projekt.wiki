@@ -1,27 +1,27 @@
-###Designer + Story:
+### Designer + Story:
 - Jonas
 - Daniel
 
-###Animator:
+### Animator:
 - Tim
 - Daniel
 
-###Leveldeveloper:
+### Leveldeveloper:
 - Leonhard
 - Moritz
 
-###Scripter + KI:
+### Scripter + KI:
 - Joshua
 - Florian
 
-###Haupt-, Levelauswahl- & Optionsmenü:
+### Haupt-, Levelauswahl- & Optionsmenü:
 - Philipp
 - Carlo
 
-###Items + Upgrades:
+### Items + Upgrades:
 - Moritz
 - Leonhard
 
-###Projektmanagement & Helfer für Alles:
+### Projektmanagement & Helfer für Alles:
 - Pablo
 - Daniel

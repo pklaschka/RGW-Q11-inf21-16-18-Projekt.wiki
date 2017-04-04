@@ -1,3 +1,4 @@
+**Ansprechpartner: @S-Florian**
 Einige Eigenschaften, wie z.B. die Beleuchtung des Levels können nicht im Levelbild dargestellt werden. Von daher ist es nun möglich, eine `.json` Datei zu erstellen, die für solche Einstellungen verantwortlich ist.
 
 Hier die Konfigurationsdatei des Test_level:

@@ -6,7 +6,7 @@
   - Objektdiagramme
   - Adjazenzmatrix
   - Programmierung der verschiedenen Methoden
-  - Graphendurchlauf (Tiefensuch u.Ä.)
+  - Graphendurchlauf (Tiefensuche u.Ä.)
 - Softwareentwicklung *(Buch S.130 ff.)*
   - Vorgehensmodelle
 - Entwurfsmuster

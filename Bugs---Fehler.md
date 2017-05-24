@@ -1,0 +1,8 @@
+- Krokodil machen kein Schaden -> Krokodile fangen einen
+- evtl. Beleuchtung, dass nicht Spieler folgt
+- nach Start Endlosmodus fehlt links Bild (wenn man Doppelsprung nach lkinks macht)
+- Krokodil spawn auf zu kleinen Inseln -> Krokodil nimmt ganze Insel ein
+- 2 Krokodile spawnen ineinander (auf zu kleinen Insel)
+- Hintergrund Bildübergang ist nicht vorhanden (schwarzer Strich)
+- kommt nicht ins Pausenmenü
+- kommt von optionen nicht mehr zurück sondern nur ins Hauptmenü (vom Pausenmenü z.b.)
